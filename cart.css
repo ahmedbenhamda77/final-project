@@ -1,0 +1,289 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #71a2ca 0%, #c9fbfa 100%);
+  color: #333;
+}
+
+
+header {
+  background-color: #111;
+  padding: 10px 20px;
+  box-sizing: border-box;
+  position: sticky; 
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  font-weight: 500;
+}
+
+
+nav a {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #b92323;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #b92323;
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: scale(1.05);
+}
+
+
+nav a.active {
+  background-color: #b92323;
+  color: #fff;
+}
+
+
+nav a:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+i {
+  font-size: 25px;
+  cursor: pointer;
+  margin: 0 10px;
+  color: #555;
+  transition: all 0.3s ease;
+}
+
+i:hover {
+  color: #b92323;
+}
+
+.fa-heart {
+  color: #ff4d4d;
+}
+
+.fa-trash-alt {
+  color: #d33;
+  transition: transform 0.2s ease;
+}
+
+.fa-trash-alt:hover {
+  transform: scale(1.2);
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+
+.shopping-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fefefe;
+  border-radius: 12px;
+  padding: 40px;
+  width: 90%;
+  max-width: 1200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.total-price {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #b92323;
+}
+
+.btn-proceed {
+  background-color: #d8712d;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto 30px auto;
+}
+
+.btn-proceed:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.btn-proceed:active {
+  transform: scale(0.95);
+}
+
+
+.list-products {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  width: 100%;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+
+.quantity {
+  font-size: 18px;
+  margin: 0 10px;
+  font-weight: 500;
+  min-width: 25px;
+  text-align: center;
+}
+
+
+.card-body div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+i.plus-btn, i.minus-btn {
+  color: #218838;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+i.plus-btn:hover, i.minus-btn:hover {
+  color: #b92323;
+  transform: scale(1.2);
+}
+
+i.heart-btn {
+  transition: transform 0.2s ease;
+}
+
+i.heart-btn.liked {
+  transform: scale(1.3);
+  color: #ff4d4d;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;                  
+    padding: 20px 40px;
+    background-color: #1b1b2f;
+    color: #f1faee;
+    font-weight: 500;
+    border-top: 2px solid #e63946;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #f1faee;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+
+.social-links img {
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+    transition: transform 0.3s ease;
+}
+
+
+.social-links a:hover {
+    color: #ff6b6b;
+}
+.social-links a:hover img {
+    transform: scale(1.2);
+}
+
